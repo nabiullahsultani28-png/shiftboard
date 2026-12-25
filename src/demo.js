@@ -16,7 +16,7 @@ const officers = [
   { id: "o1", name: "Aaron Pell", certs: ["Patrol"], off: [5, 6], area: "Los Angeles", sites: ["Harbor Court Apartments"] },
   { id: "o2", name: "Bianca Ruiz", certs: ["First aid"], off: [5, 6], area: "New York", sites: ["Orchard Medical Plaza"] },
   { id: "o3", name: "Caleb Stone", certs: ["Patrol"], off: [2, 3], area: "Los Angeles", sites: ["Harbor Court Apartments"] },
-  { id: "o4", name: "Dana Whitlock", certs: [], off: [0, 1], area: "Chicago", sites: ["Millbrook Logistics Park"] },
+  { id: "o4", name: "Dana Wells", certs: [], off: [0, 1], area: "Chicago", sites: ["Millbrook Logistics Park"] },
   { id: "o5", name: "Elias Moreno", certs: ["Patrol", "First aid"], off: [4, 5], area: "Chicago", sites: ["Millbrook Logistics Park"] },
   { id: "o6", name: "Farah Quinn", certs: ["First aid"], off: [5, 6], area: "New York", sites: ["Orchard Medical Plaza"] },
   { id: "o7", name: "Gordon Lake", certs: [], off: [5, 6], area: "Chicago", sites: ["Millbrook Logistics Park"] },
