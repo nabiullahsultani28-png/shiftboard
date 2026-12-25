@@ -50,7 +50,7 @@ tbody th[scope="row"] { text-align: left; font-weight: 550; padding: 6px 10px 6p
 tbody th[scope="row"] small { display: block; font-weight: 450; color: var(--muted); font-size: 12px; }
 td { padding: 3px; }
 thead th:first-child { padding-left: 18px; }
-td:last-child { padding-right: 14px; } thead th:last-child { padding-right: 14px; }
+td:last-child, thead th:last-child { padding-right: 9px; }
 tbody tr:last-child td, tbody tr:last-child th { padding-bottom: 14px; }
 .shift { width: 100%; height: 44px; border: 0; border-left: 4px solid; border-radius: 6px; text-align: left; padding: 4px 6px; font-size: 12.5px; font-weight: 550; line-height: 1.22; cursor: pointer; overflow: hidden; }
 .shift.day { background: var(--day); border-color: var(--day-edge); } .shift.evening { background: var(--evening); border-color: var(--evening-edge); }
