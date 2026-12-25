@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shiftboard, shift coverage for dispatchers</title>
+  <meta name="description" content="See every shift of the week, fill open ones with officers who can really take them, and hand over in one click. Demo data.">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><img src="assets/icon.svg" alt="" width="30" height="30"><h1>Shiftboard</h1><span class="tag">Demo data</span></div>
+    <div class="tools">
+      <label class="zone">Show times in
+        <select id="zone">
+          <option value="">Site time</option>
+          <option value="America/Los_Angeles">Los Angeles</option>
+          <option value="America/Chicago">Chicago</option>
+          <option value="America/New_York">New York</option>
+          <option value="Europe/Istanbul">Istanbul</option>
+        </select>
+      </label>
+      <button type="button" id="csv">Export CSV</button>
+      <button type="button" id="reset">Reset demo</button>
+    </div>
+  </header>
+  <section class="summary" id="summary" aria-label="This week"></section>
+  <main>
+    <section class="board" aria-labelledby="week-title">
+      <div class="board-head">
+        <h2 id="week-title"></h2>
+        <ul class="legend" aria-label="Colors"><li class="day">Day</li><li class="evening">Evening</li><li class="night">Night</li><li class="open">Open</li></ul>
+      </div>
+      <div class="scroll" tabindex="0" role="region" aria-label="Schedule"><table id="grid"></table></div>
+    </section>
+    <aside class="side" id="side" aria-live="polite"></aside>
+  </main>
+  <section class="lower">
+    <section class="card" aria-labelledby="log-title"><h2 id="log-title">Call-offs</h2><div id="log"></div></section>
+    <section class="card" aria-labelledby="hand-title">
+      <div class="card-head"><h2 id="hand-title">Shift handover</h2>
+        <div class="row"><label>Day <select id="hand-day"></select></label><button type="button" id="copy">Copy text</button></div></div>
+      <pre id="handover" tabindex="0"></pre>
+    </section>
+  </section>
+  <footer>Every company, site and person here is invented. Changes stay in this browser.</footer>
+  <div class="toast" id="toast" role="status"></div>
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>

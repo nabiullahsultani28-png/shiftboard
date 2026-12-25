@@ -1,0 +1,11 @@
+{
+  "name": "shiftboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Shift coverage board for dispatchers who run guard and field teams across several sites.",
+  "type": "module",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "test": "node --test"
+  }
+}
